@@ -1,3 +1,7 @@
+November 19 integration through official `7d80c0f0` adds immediate filling of the eight
+concurrent tile-loading slots. Existing cursor zoom, popup layout, storage, help and the
+periodic-scanner configuration hold remain unchanged. Earlier integration details follow.
+
 # Patriam upstream integration
 
 Master includes official BlueMap upstream/master through a61e143f (October 14, 2026),
