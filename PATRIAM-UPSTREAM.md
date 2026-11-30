@@ -1,3 +1,18 @@
+## November 29, 2026
+
+Integrated nine commits through official `baed11c4b837ab98875a24a2137cd48cc13f1822`.
+The changes update the frontend packages (Three.js, Vue, Vue I18n and Sass), Node, Gradle
+and build plugins. The BlueMapAPI submodule moves to `bed30758ea3ccb7781dce9eb4f08a87bc12067f3`;
+its two incoming commits change only Gradle and Spotless. The app already uses Vue I18n's
+Composition API and does not use the removed legacy pluralization methods.
+
+Keep terrain-anchored cursor zoom, popup layout, transactional storage and the
+permission-filtered help. The local frontend gate still runs before bundling and the Paper
+jar still shares the flow-math library with its consumers. No server configuration keys
+changed. The periodic scanner and its key remain withheld. The existing webroot is managed
+separately from jar delivery. The upstream 5.29 instructions describe how to refresh it at
+activation.
+
 November 19 integration through official `7d80c0f0` adds immediate filling of the eight
 concurrent tile-loading slots. Existing cursor zoom, popup layout, storage, help and the
 periodic-scanner configuration hold remain unchanged. Earlier integration details follow.
