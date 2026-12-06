@@ -22,17 +22,25 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
  * THE SOFTWARE.
  */
-package de.bluecolored.bluemap.common.commands;
+package de.bluecolored.bluemap.common.web.http;
 
-import java.lang.annotation.ElementType;
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
-import java.lang.annotation.Target;
+import lombok.Getter;
 
-@Retention(RetentionPolicy.RUNTIME)
-@Target(ElementType.METHOD)
-public @interface Permission {
+import java.io.IOException;
 
-    String value();
+@Getter
+public class HttpRequestException extends IOException {
+
+    private final HttpStatusCode status;
+
+    public HttpRequestException(HttpStatusCode status, String message) {
+        super(message);
+        this.status = status;
+    }
+
+    public HttpRequestException(HttpStatusCode status, String message, Throwable cause) {
+        super(message, cause);
+        this.status = status;
+    }
 
 }

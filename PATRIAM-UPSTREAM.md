@@ -1,3 +1,18 @@
+## December 5, 2026
+
+Integrated eleven commits through official `21f2b36eb4a9c113c03dee6f88857e96d3316ae4`.
+Adopt HTTP request parsing hardening, read-only SQL key lookup, Chromium pointer lock,
+Minecraft 26.4 status/biome compatibility and BlueCommands 2.0. The API gitlink advances to
+`b6eda3e494af835ca1b17afa888f2db0fd5b05c9`; both API commits change build tooling only.
+
+Preserve terrain-anchored zoom, popup layout, transactional map writes and the frontend
+regression gate. Keep the fork's permission-filtered help with separate staff pages and
+console access. BlueCommands now supplies its permission checker directly; command execution
+and completion must retain actual grant filtering. The help import conflict retains the
+fork's unloaded help and explicit component formatting. Status stays an explicit command.
+No operator key or default is added, and the periodic scanner remains disabled with its
+configuration key withheld. Deployment must preserve the separately managed live webroot.
+
 ## November 29, 2026
 
 Integrated nine commits through official `baed11c4b837ab98875a24a2137cd48cc13f1822`.
