@@ -22,7 +22,6 @@ commons-cli = { module = "commons-cli:commons-cli", version = "1.11.0" }
 commons-dbcp2 = { module = "org.apache.commons:commons-dbcp2", version = "2.14.0" }
 configurate-hocon = { module = "org.spongepowered:configurate-hocon", version.ref = "configurate" }
 configurate-gson = { module = "org.spongepowered:configurate-gson", version.ref = "configurate" }
-fabric-permissions = { module = "me.lucko:fabric-permissions-api", version = "0.7.0" }
 flow-math = { module = "com.flowpowered:flow-math", version = "1.0.3" }
 gson = { module = "com.google.code.gson:gson", version = "2.8.9" }
 guava = { module = "com.google.guava:guava", version = "33.3.0-jre" }
@@ -38,17 +37,17 @@ lz4 = { module = "at.yawk.lz4:lz4-java", version = "1.10.1" }
 
 [plugins]
 curseforge-publish = { id = "io.github.themrmilchmann.curseforge-publish", version = "0.11.0" }
-forgegradle = { id = "net.minecraftforge.gradle", version = "7.0.40" }
+forgegradle = { id = "net.minecraftforge.gradle", version = "7.0.41" }
 hangar = { id = "io.papermc.hangar-publish-plugin", version = "0.1.4" }
 jarjar = { id = "net.minecraftforge.jarjar", version = "0.2.3" }
-loom = { id = "net.fabricmc.fabric-loom", version = "1.17-SNAPSHOT" }
+loom = { id = "net.fabricmc.fabric-loom", version = "1.19-SNAPSHOT" }
 minotaur = { id = "com.modrinth.minotaur", version = "2.10.0" }
 node-gradle = { id = "com.github.node-gradle.node", version = "7.1.0" }
-neoforge-gradle = { id = "net.neoforged.moddev", version = "2.0.148" }
+neoforge-gradle = { id = "net.neoforged.moddev", version = "2.0.150" }
 shadow = { id = "com.gradleup.shadow", version = "9.6.1" }
 sponge-plugin = { id = "org.spongepowered.gradle.plugin", version.ref = "spongegradle" }
 sponge-ore = { id = "org.spongepowered.gradle.ore", version.ref = "spongegradle" }
-spotless = { id = "com.diffplug.spotless", version = "8.11.0" }
+spotless = { id = "com.diffplug.spotless", version = "8.12.0" }
 
 [bundles]
 junit-runtime = [ "junit-platform-launcher", "junit-vintage-engine", "junit-jupiter-engine" ]

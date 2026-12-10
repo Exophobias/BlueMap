@@ -7,12 +7,23 @@ plugins {
 val supportedMinecraftVersions = listOf(
     "26.1.1", "26.1.2",
     "26.2",
-    "26.3"
+    "26.3",
+    "26.4"
 )
 
 val paper263 = providers.gradleProperty("paper26.3").isPresent
-val apiVersion = if (paper263) "26.3" else "26.1.1"
-val paperVersion = if (paper263) "26.3.build.26-alpha" else "26.1.1.build.29-alpha"
+val paper264 = providers.gradleProperty("paper26.4").isPresent
+require(!(paper263 && paper264)) { "Choose a single Paper build target" }
+val apiVersion = when {
+    paper264 -> "26.4"
+    paper263 -> "26.3"
+    else -> "26.1.1"
+}
+val paperVersion = when {
+    paper264 -> "26.4.build.58-alpha"
+    paper263 -> "26.3.build.26-alpha"
+    else -> "26.1.1.build.29-alpha"
+}
 
 dependencies {
     api ( project( ":common" ) ) {

@@ -1,3 +1,12 @@
+## December 9, 2026
+
+Upstream master through b29581718 declares Paper and Spigot 26.4 support. BlueMapAPI
+96db23b5 updates only its Gradle wrapper. Keep the Paper implementation's shared flow-math
+library, permission-filtered help and terrain-anchored cursor. The scanner and its
+operator key remain deferred pending a preserving config migration. The 26.3 and 26.4
+builds select their own resolved API and descriptor, so use the matching jar on each host.
+Run the core/help and webapp test gates after the Vue, Vue I18n and Hammer.js updates.
+
 ## December 5, 2026
 
 Integrated eleven commits through official `21f2b36eb4a9c113c03dee6f88857e96d3316ae4`.
